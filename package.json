@@ -1,0 +1,21 @@
+{
+  "name": "aero",
+  "version": "0.3.2",
+  "private": true,
+  "description": "AERO – vasúti operátor menedzserjáték (nyílt forráskódú)",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5178 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --experimental-strip-types --test src/*.test.ts",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.12.4",
+    "typescript": "5.9.3",
+    "vite": "8.3.5"
+  },
+  "dependencies": {}
+}
